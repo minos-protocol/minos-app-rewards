@@ -1,0 +1,40 @@
+{
+  "reward_date": "2026-11-28",
+  "timezone": "America/New_York",
+  "minimum_credits": 3,
+  "daily_pool_units": 101,
+  "eligible_coldkeys": 2,
+  "eligible_without_coldkey": 1,
+  "eligible_recipients": 3,
+  "per_coldkey_units": 33,
+  "reserved_units": 33,
+  "allocated_units": 99,
+  "unallocated_units": 2,
+  "verified_topics_without_coldkey": 3,
+  "verified_topics_without_coldkey_or_user_id": 0,
+  "eligible_miners": [
+    {
+      "payout_coldkey": "demo-coldkey-A",
+      "verified_topics": 4,
+      "reward_units": 33
+    },
+    {
+      "payout_coldkey": "demo-coldkey-B",
+      "verified_topics": 3,
+      "reward_units": 33
+    }
+  ],
+  "pending_manual_payouts": [
+    {
+      "user_id": "demo-account-D",
+      "verified_topics": 3,
+      "reward_units": 33
+    }
+  ],
+  "below_threshold_miners": [
+    {
+      "payout_coldkey": "demo-coldkey-C",
+      "verified_topics": 2
+    }
+  ]
+}

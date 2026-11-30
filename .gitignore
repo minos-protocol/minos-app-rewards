@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+/.venv/
+/private/
+/exports/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx

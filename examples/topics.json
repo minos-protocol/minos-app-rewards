@@ -1,0 +1,128 @@
+[
+  {
+    "topic_credit_id": "a1",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-A",
+    "work_status": "verified",
+    "user_id": "demo-account-A"
+  },
+  {
+    "topic_credit_id": "a2",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-A",
+    "work_status": "verified",
+    "user_id": "demo-account-A"
+  },
+  {
+    "topic_credit_id": "a3",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-A",
+    "work_status": "verified",
+    "user_id": "demo-account-A"
+  },
+  {
+    "topic_credit_id": "a4",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-A",
+    "work_status": "verified",
+    "user_id": "demo-account-A"
+  },
+  {
+    "topic_credit_id": "a4",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-A",
+    "work_status": "verified",
+    "user_id": "demo-account-A"
+  },
+  {
+    "topic_credit_id": "b1",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-B",
+    "work_status": "verified",
+    "user_id": "demo-account-B"
+  },
+  {
+    "topic_credit_id": "b2",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-B",
+    "work_status": "verified",
+    "user_id": "demo-account-B"
+  },
+  {
+    "topic_credit_id": "b3",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-B",
+    "work_status": "verified",
+    "user_id": "demo-account-B"
+  },
+  {
+    "topic_credit_id": "c1",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-C",
+    "work_status": "verified",
+    "user_id": "demo-account-C"
+  },
+  {
+    "topic_credit_id": "c2",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-C",
+    "work_status": "verified",
+    "user_id": "demo-account-C"
+  },
+  {
+    "topic_credit_id": "c3",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-C",
+    "work_status": "invalid",
+    "user_id": "demo-account-C"
+  },
+  {
+    "topic_credit_id": "c4",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-C",
+    "work_status": "pending",
+    "user_id": "demo-account-C"
+  },
+  {
+    "topic_credit_id": "c5",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-C",
+    "work_status": "duplicate",
+    "user_id": "demo-account-C"
+  },
+  {
+    "topic_credit_id": "c6",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": "demo-coldkey-C",
+    "work_status": "incomplete",
+    "user_id": "demo-account-C"
+  },
+  {
+    "topic_credit_id": "prior",
+    "first_uploaded_at": "2026-11-28T04:59:59Z",
+    "payout_coldkey": "demo-coldkey-C",
+    "work_status": "verified",
+    "user_id": "demo-account-C"
+  },
+  {
+    "topic_credit_id": "unassigned",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": null,
+    "work_status": "verified",
+    "user_id": "demo-account-D"
+  },
+  {
+    "topic_credit_id": "unassigned-2",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": null,
+    "work_status": "verified",
+    "user_id": "demo-account-D"
+  },
+  {
+    "topic_credit_id": "unassigned-3",
+    "first_uploaded_at": "2026-11-28T15:00:00Z",
+    "payout_coldkey": null,
+    "work_status": "verified",
+    "user_id": "demo-account-D"
+  }
+]
